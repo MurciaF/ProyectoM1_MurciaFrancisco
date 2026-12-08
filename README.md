@@ -1,6 +1,6 @@
-#Proceso de limpieza y análisis exploratorio de datos: Dataset de restaurantes
+# Proceso de limpieza y análisis exploratorio de datos: Dataset de restaurantes
 
-##Tecnologías y herramientas utilizadas
+## Tecnologías y herramientas utilizadas
 
 - **Python:** lenguaje de programación utilizado para el procesamiento y análisis de datos.
 - **Pandas:** manipulación, limpieza y transformación de datos.
@@ -9,7 +9,7 @@
 - **Jupyter Notebook:** entorno de trabajo para desarrollar y documentar el análisis.
 - **Yelp API:** obtención de información sobre restaurantes de Dallas.
 
-##1. Importación y preparación de los datos
+## 1. Importación y preparación de los datos
 
 Se importan las bibliotecas necesarias, se carga el archivo CSV y se crea una copia del dataset original para trabajar sobre ella, preservando los datos iniciales.
 
